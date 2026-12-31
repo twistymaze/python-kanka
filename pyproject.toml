@@ -57,7 +57,7 @@ dev = [
     "build==1.6.1",
     "twine==7.0.0",
     "pre-commit==4.7.0",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
 ]
 
 [tool.hatch.build.targets.wheel]
